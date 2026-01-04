@@ -1,0 +1,6 @@
+Scanning 127.0.0.1 from port 20 to 100
+
+[+] Port 22 OPEN
+    Banner: SSH-2.0-OpenSSH_8.9
+[+] Port 80 OPEN
+    Banner: Apache/2.4.52
